@@ -6,9 +6,9 @@ import torch.nn as nn
 import matplotlib.pyplot as plt
 from sentence_transformers import SentenceTransformer, models
 
-st.set_page_config(page_title='Urdu Podcast Emotion Analyzer')
-st.title('Urdu Podcast Emotion Analyzer')
-st.write('Upload a transcribed podcast episode as a CSV with the columns **start_s** and **transcript**.')
+st.set_page_config(page_title='Podcasts Emotion Analyzer')
+st.title('Podcasts Emotion Analyzer')
+st.write('Upload a podcast episode as a CSV file here:')
 
 class MLP(nn.Module):
     def __init__(self, input_dim, n_classes):
